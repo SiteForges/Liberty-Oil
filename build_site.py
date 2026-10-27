@@ -608,7 +608,7 @@ write("about.html", about_html)
 # ---------------------------------------------------------------------------
 specials_html = head(
     "Liberty Oil Inc | Weekly Specials",
-    "Browse Liberty Oil weekly specials for October 17–24, 2026, including drinks, candy, household items, motor oil, sunglasses, and 21+ offers.",
+    "Browse Liberty Oil weekly finds, new arrivals, snacks, candy, drinks, and convenience items available in store.",
     "specials.html"
 ) + "\n" + topbar(
     "This week's specials, in store now", "DoorDash main store", "https://www.doordash.com/convenience/store/24620532"
@@ -616,8 +616,8 @@ specials_html = head(
 <main id="main-content" tabindex="-1">
 {page_hero(
     "Weekly Specials",
-    "This week's specials at Liberty Oil.",
-    "Eight limited-time offers are available October 17&ndash;24, 2026, including C4 Energy, OH! Chile Candy, Modest Odor Spray, Peanut M&amp;M's, Chevron Supreme Motor Oil, sunglasses, BuzzBallz Biggies, and Apothic wine.",
+    "This week's finds at Liberty Oil.",
+    "Fresh deals and new arrivals include Cascade Mountain Spring Water, Werner nuts and snacks, Oh! Chile Candy, chips from Mexico, lighters, Christmas squishies, and press-spin tops.",
     SPECIALS_ACTIONS,
     note="While supplies last. Prices and availability may vary in store. Valid October 17&ndash;24, 2026. Alcohol offers require valid ID and are available to customers age 21 and older only."
 )}
@@ -632,19 +632,18 @@ specials_html = head(
         <p class="sub">Show the poster in store if you need help finding an item. Offers are available while supplies last.</p>
       </div>
       <figure class="weekly-poster reveal">
-        <img src="assets/specials/weekly-specials-oct-17-24-2026.png" alt="Liberty Oil weekly specials poster for October 17 through 24, 2026" width="1024" height="1536">
-        <figcaption>Liberty Oil weekly specials &middot; October 17&ndash;24, 2026</figcaption>
+        <img src="assets/specials/liberty-oil-weekly-finds.png" alt="Liberty Oil Weekly Finds poster showing current drinks, snacks, candy, lighters, and new arrivals" width="1024" height="1536">
+        <figcaption>Liberty Oil Weekly Finds &middot; fresh deals and new arrivals</figcaption>
       </figure>
 
       <div class="deal-summary-grid reveal-group" aria-label="Weekly specials in text">
-        <article class="deal-summary reveal"><span class="deal-type">Energy Drink</span><h3>C4 Energy</h3><strong>$3.29 + tax</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Candy</span><h3>OH! Chile Candy</h3><strong>$4.99</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Household</span><h3>Modest Odor Spray</h3><strong>$5.99</strong></article>
-        <article class="deal-summary reveal featured"><span class="deal-type">Grocery Reward</span><h3>Peanut M&amp;M's</h3><strong>Free with a grocery purchase of $50 or more</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Automotive</span><h3>Chevron Supreme Motor Oil</h3><strong>$5.99</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Accessories</span><h3>Sunglasses</h3><strong>$2 off</strong></article>
-        <article class="deal-summary reveal adult"><span class="deal-type">21+ Only</span><h3>BuzzBallz Biggies</h3><strong>$23.99</strong></article>
-        <article class="deal-summary reveal adult"><span class="deal-type">21+ Only</span><h3>Apothic Wine</h3><strong>$12.99</strong></article>
+        <article class="deal-summary reveal featured"><span class="deal-type">Water</span><h3>Cascade Mountain Spring Water</h3><strong>$1 off</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Snacks</span><h3>Werner Nuts &amp; Snacks</h3><strong>$2.99</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Candy</span><h3>Oh! Chile Candy</h3><strong>Assorted flavors</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">New arrivals</span><h3>Chips from Mexico</h3><strong>New arrivals</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Lighters</span><h3>Laser and Gun Lighters</h3><strong>$4.99</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">New arrivals</span><h3>Christmas Squishies</h3><strong>New collection</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">New arrivals</span><h3>Press Spin Tops</h3><strong>New arrival</strong></article>
       </div>
     </div>
   </section>
