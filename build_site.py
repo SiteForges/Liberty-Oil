@@ -608,42 +608,43 @@ write("about.html", about_html)
 # ---------------------------------------------------------------------------
 specials_html = head(
     "Liberty Oil Inc | Weekly Specials",
-    "Browse Liberty Oil weekly finds, new arrivals, snacks, candy, drinks, and convenience items available in store.",
+    "Browse Liberty Oil coastal in-store specials, including drinks, essentials, surf supplies, and wine offers.",
     "specials.html"
 ) + "\n" + topbar(
     "This week's specials, in store now", "DoorDash main store", "https://www.doordash.com/convenience/store/24620532"
 ) + "\n" + header("specials.html") + f'''
 <main id="main-content" tabindex="-1">
 {page_hero(
-    "Weekly Specials",
-    "This week's finds at Liberty Oil.",
-    "Fresh deals and new arrivals include Cascade Mountain Spring Water, Werner nuts and snacks, Oh! Chile Candy, chips from Mexico, lighters, Christmas squishies, and press-spin tops.",
+    "Coastal In-Store Specials",
+    "This week's in-store specials at Liberty Oil.",
+    "Explore Calypso Lemonade, Electrolit, imported Red Bull, imported sodas, laundry essentials, surf wax, and wine specials.",
     SPECIALS_ACTIONS,
-    note="While supplies last. Prices and availability may vary in store. Valid October 17&ndash;24, 2026. Alcohol offers require valid ID and are available to customers age 21 and older only."
+    note="While supplies last. Prices and availability may vary in store. Wine offers require valid ID and are available to customers age 21 and older only."
 )}
 
   <section class="section">
     <div class="container">
       <div class="section-heading reveal">
         <div>
-          <p class="eyebrow">October 17&ndash;24, 2026</p>
-          <h2>This week's complete specials.</h2>
+          <p class="eyebrow">In-store now</p>
+          <h2>Coastal specials and essentials.</h2>
         </div>
         <p class="sub">Show the poster in store if you need help finding an item. Offers are available while supplies last.</p>
       </div>
       <figure class="weekly-poster reveal">
-        <img src="assets/specials/liberty-oil-weekly-finds.png" alt="Liberty Oil Weekly Finds poster showing current drinks, snacks, candy, lighters, and new arrivals" width="1024" height="1536">
-        <figcaption>Liberty Oil Weekly Finds &middot; fresh deals and new arrivals</figcaption>
+        <img src="assets/specials/liberty-oil-weekly-finds.png" alt="Liberty Oil Coastal In-Store Specials poster showing Calypso Lemonade, Electrolit, imported Red Bull, imported sodas, laundry essentials, surf wax, 19 Crimes wine, and Yellow Tail wine" width="1024" height="1536">
+        <figcaption>Liberty Oil Coastal In-Store Specials &middot; drinks, essentials, surf supplies, and wine</figcaption>
       </figure>
 
       <div class="deal-summary-grid reveal-group" aria-label="Weekly specials in text">
-        <article class="deal-summary reveal featured"><span class="deal-type">Water</span><h3>Cascade Mountain Spring Water</h3><strong>$1 off</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Snacks</span><h3>Werner Nuts &amp; Snacks</h3><strong>$2.99</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Candy</span><h3>Oh! Chile Candy</h3><strong>Assorted flavors</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">New arrivals</span><h3>Chips from Mexico</h3><strong>New arrivals</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Lighters</span><h3>Laser and Gun Lighters</h3><strong>$4.99</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">New arrivals</span><h3>Christmas Squishies</h3><strong>New collection</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">New arrivals</span><h3>Press Spin Tops</h3><strong>New arrival</strong></article>
+        <article class="deal-summary reveal featured"><span class="deal-type">Drinks</span><h3>Calypso Lemonade</h3><strong>$2.45 + tax</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Electrolit</h3><strong>$3.55</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Imported Red Bull</h3><strong>Explore the selection</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Imported Sodas</h3><strong>Discover different flavors</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Essentials</span><h3>Laundry Essentials</h3><strong>$3.99 each</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Surf supplies</span><h3>Surf Wax</h3><strong>2 for $5 + tax + CRV</strong></article>
+        <article class="deal-summary reveal adult"><span class="deal-type">Wine specials · 21+</span><h3>19 Crimes Wine</h3><strong>10% off</strong></article>
+        <article class="deal-summary reveal adult"><span class="deal-type">Wine specials · 21+</span><h3>Yellow Tail Wine</h3><strong>$7.99 with tax</strong></article>
       </div>
     </div>
   </section>
