@@ -65,7 +65,7 @@ LOCAL_BUSINESS_JSONLD = """  <script type="application/ld+json">
 """ % (SITE_URL, SITE_URL)
 
 
-def head(title, description, page="index.html"):
+def head(title, description, page="index.html", social_image="assets/optimized/pier-drone.webp"):
     canonical = f"{SITE_URL}/" if page == "index.html" else f"{SITE_URL}/{page}"
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -82,12 +82,12 @@ def head(title, description, page="index.html"):
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{description}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{SITE_URL}/assets/optimized/pier-drone.webp">
+  <meta property="og:image" content="{SITE_URL}/{social_image}">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{description}">
-  <meta name="twitter:image" content="{SITE_URL}/assets/optimized/pier-drone.webp">
+  <meta name="twitter:image" content="{SITE_URL}/{social_image}">
   <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
@@ -310,7 +310,7 @@ CATEGORIES = [
     ("snacks", "Snacks", "Chips, salty favorites, and fast snack-stop picks."),
     ("candy", "Candy", "Sweet quick-pick items for checkout, cravings, and road trips."),
     ("energy-drinks", "Energy Drinks", "High-energy cooler options for workdays, long drives, and late nights."),
-    ("specials", "Specials", "Store picks, grocery-style grabs, and featured convenience items."),
+    ("specials", "Specials", "Christmas weekly specials on imported chips, Foster&rsquo;s beer, and lighters."),
 ]
 
 
@@ -428,11 +428,11 @@ index_html = head(
       <div class="ribbon reveal">
         <div>
           <p class="eyebrow">This Week</p>
-          <h2>New specials go up in-store every week.</h2>
-          <p>Grocery-style grabs and featured convenience picks &mdash; ask at the counter or check DoorDash for what's currently discounted.</p>
+          <h2>Christmas Weekly Specials</h2>
+          <p>Imported chips 2 for $6.50, Foster&rsquo;s beer 2 for $6, and lighters 10% off in store.</p>
         </div>
         <div class="ribbon-cta">
-          <a class="btn btn-invert" href="specials.html">See Current Deals</a>
+          <a class="btn btn-invert" href="specials.html">See the Christmas Flyer</a>
         </div>
       </div>
     </div>
@@ -607,19 +607,20 @@ write("about.html", about_html)
 # SPECIALS
 # ---------------------------------------------------------------------------
 specials_html = head(
-    "Liberty Oil Inc | Weekly Specials",
-    "Browse Liberty Oil coastal in-store specials, including drinks, essentials, surf supplies, and wine offers.",
-    "specials.html"
+    "Liberty Oil Inc | Christmas Weekly Specials",
+    "See Liberty Oil's Christmas weekly specials on imported chips, Foster's beer, and lighters, plus festive in-store picks.",
+    "specials.html",
+    social_image="assets/specials/liberty-oil-christmas-weekly-specials.png",
 ) + "\n" + topbar(
-    "This week's specials, in store now", "DoorDash main store", "https://www.doordash.com/convenience/store/24620532"
+    "Christmas weekly specials, in store now", "DoorDash main store", "https://www.doordash.com/convenience/store/24620532"
 ) + "\n" + header("specials.html") + f'''
 <main id="main-content" tabindex="-1">
 {page_hero(
-    "Coastal In-Store Specials",
-    "This week's in-store specials at Liberty Oil.",
-    "Explore Calypso Lemonade, Electrolit, imported Red Bull, imported sodas, laundry essentials, surf wax, and wine specials.",
+    "Christmas Weekly Specials",
+    "Christmas weekly specials at Liberty Oil",
+    "Imported chips are 2 for $6.50, Foster&rsquo;s beer is 2 for $6, and lighters are 10% off.",
     SPECIALS_ACTIONS,
-    note="While supplies last. Prices and availability may vary in store. Wine offers require valid ID and are available to customers age 21 and older only."
+    note="While supplies last. Prices and availability may vary in store. Beer and wine offers require valid ID and are available to customers age 21 and older only."
 )}
 
   <section class="section">
@@ -627,24 +628,23 @@ specials_html = head(
       <div class="section-heading reveal">
         <div>
           <p class="eyebrow">In-store now</p>
-          <h2>Coastal specials and essentials.</h2>
+          <h2>Christmas flyer and in-store offers</h2>
         </div>
         <p class="sub">Show the poster in store if you need help finding an item. Offers are available while supplies last.</p>
       </div>
       <figure class="weekly-poster reveal">
-        <img src="assets/specials/liberty-oil-weekly-finds.png" alt="Liberty Oil Coastal In-Store Specials poster showing Calypso Lemonade, Electrolit, imported Red Bull, imported sodas, laundry essentials, surf wax, 19 Crimes wine, and Yellow Tail wine" width="1024" height="1536">
-        <figcaption>Liberty Oil Coastal In-Store Specials &middot; drinks, essentials, surf supplies, and wine</figcaption>
+        <img src="assets/specials/liberty-oil-christmas-weekly-specials.png" alt="Liberty Oil Christmas Weekly Specials flyer. Product names and offers are listed below." width="1024" height="1536">
+        <figcaption>Liberty Oil Christmas Weekly Specials</figcaption>
       </figure>
 
       <div class="deal-summary-grid reveal-group" aria-label="Weekly specials in text">
-        <article class="deal-summary reveal featured"><span class="deal-type">Drinks</span><h3>Calypso Lemonade</h3><strong>$2.45 + tax</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Electrolit</h3><strong>$3.55</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Imported Red Bull</h3><strong>Explore the selection</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Imported Sodas</h3><strong>Discover different flavors</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Essentials</span><h3>Laundry Essentials</h3><strong>$3.99 each</strong></article>
-        <article class="deal-summary reveal"><span class="deal-type">Surf supplies</span><h3>Surf Wax</h3><strong>2 for $5 + tax + CRV</strong></article>
-        <article class="deal-summary reveal adult"><span class="deal-type">Wine specials · 21+</span><h3>19 Crimes Wine</h3><strong>10% off</strong></article>
-        <article class="deal-summary reveal adult"><span class="deal-type">Wine specials · 21+</span><h3>Yellow Tail Wine</h3><strong>$7.99 with tax</strong></article>
+        <article class="deal-summary reveal featured"><span class="deal-type">Snacks</span><h3>Imported Chips</h3><strong>2 for $6.50</strong></article>
+        <article class="deal-summary reveal adult"><span class="deal-type">Beer &middot; 21+</span><h3>Foster&rsquo;s Beer</h3><strong>2 for $6 (regular $3.49 each)</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Accessories</span><h3>Lighters</h3><strong>10% off</strong></article>
+        <article class="deal-summary reveal adult"><span class="deal-type">Wine &middot; 21+</span><h3>Champagne &amp; Sparkling Wine</h3><strong>In-store selection</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Drinks</span><h3>Imported Sodas</h3><strong>In-store selection</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Candy</span><h3>Peelerz Gummies</h3><strong>Grape, raspberry, and mango</strong></article>
+        <article class="deal-summary reveal"><span class="deal-type">Toys</span><h3>Christmas Squishy Toys</h3><strong>In-store selection</strong></article>
       </div>
     </div>
   </section>
